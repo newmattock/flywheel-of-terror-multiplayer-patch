@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="fot_multiplayer_patch"
+version="1.0.0"
+displayName="Flywheel of Terror Multiplayer Patch"
+authors="Codex"
+description='''Restores the Multiplayer button on Flywheel of Terror's custom title screen.'''
+
+[[dependencies.fot_multiplayer_patch]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.fot_multiplayer_patch]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="CLIENT"
